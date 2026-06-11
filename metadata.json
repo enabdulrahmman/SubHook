@@ -1,0 +1,6 @@
+{
+  "name": "SubHook",
+  "description": "منصة SubHook للاشتراكات والخدمات الرقمية - المهندس عبد الرحمن الريمي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
